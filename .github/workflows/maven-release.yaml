@@ -7,4 +7,4 @@ jobs:
     permissions:
       contents: write
       packages: write
-    uses: Forsakringskassan/.github/.github/workflows/bundle-maven-release.yaml@625efb1a02018d86c0a2ce616074a8c61af97ae9 # main
+    uses: Forsakringskassan/.github/.github/workflows/bundle-maven-release.yaml@1c8b290ebd7bd260f75ccca9841cf9372221e231 # main
