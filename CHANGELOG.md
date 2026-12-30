@@ -2,6 +2,12 @@
 
 Changelog of rimfrost-process-vab-bff.
 
+## 0.1.1 (2026-12-30)
+
+### Bug Fixes
+
+-  bump rimfrost-framework-bff to 0.1.0 ([04c99](https://github.com/Forsakringskassan/rimfrost-process-vab-bff/commit/04c9926b1516f73) Ulf Slunga)  
+
 ## 0.1.0 (2026-12-29)
 
 ### Features
